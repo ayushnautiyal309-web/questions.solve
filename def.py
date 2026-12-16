@@ -2,7 +2,7 @@ print("---menu---")
 print("enter 1 for compare")
 print("enter 2 for sum of digits")
 print("enter 3 for reverse the number")
-X = int(input("enter your choice\n"))
+X = int(input("enter your choice between 1 to 3 \n"))
 
 
 def compare():
